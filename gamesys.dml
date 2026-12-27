@@ -1,0 +1,33 @@
+DML1
+FINGERPRINT
+{
+ NAME -2098 "Avatar"
+ NAME -1842 "Crate"
+ NAME -2603 "RopeArrow"
+}
+#script "Squirrel"
+CreateArch "MetaProperty" "M-VPRA012Player"
+{
+ +ObjProp "Scripts"
+ {
+  "Script 0" "VPRA012Player"
+  "Don't Inherit" FALSE
+ }
+}
++MetaProp "Avatar" "M-VPRA012Player"
+CreateArch "MetaProperty" "M-VPRA012Crate"
+{
+ +ObjProp "Scripts"
+ {
+  "Script 0" "VPRA012Crate"
+  "Don't Inherit" FALSE
+ }
+}
++MetaProp "Crate" "M-VPRA012Crate"
+CreateArch "MetaProperty" "M-VPRA012Anchor"
+{
+ +ObjProp "Immobile"
+ {
+  "" TRUE
+ }
+}
