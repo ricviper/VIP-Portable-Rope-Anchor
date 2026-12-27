@@ -1,0 +1,8 @@
+VIP Portable Rope Anchor - v0.1.0 Beta
+Thief: The Dark Project Remastered | Thief VIP Studio / Ric Viper
+
+EN: Place VPRA012.kpf in the game's mods folder. Enable it via Extras > Mods, apply and start a fresh mission. With VMM, use Normal priority. Equip a rope arrow, let an ordinary wooden crate settle, then shoot the crate. The engine creates the rope natively. Recover the arrow to release an anchor; crates not anchored retain their original physics when the rope arrow is no longer selected. Back up saves; remove or disable the KPF before beginning another fresh mission. This is an initial beta tested on Windows/Steam; custom FM objects may differ. Standalone, no DLL or manager required. This package preserves the validated VPRA012 build, including its internal test label.
+
+PT-BR: Coloque VPRA012.kpf na pasta mods do jogo. Ative em Extras > Mods, aplique e inicie uma missão nova. No VMM use prioridade Normal. Equipe a flecha de corda, deixe uma caixa de madeira comum parar e dispare contra ela. A corda é gerada nativamente pelo jogo. Recolha a flecha para liberar a ancoragem. Caixas sem âncora voltam à física original quando a flecha de corda deixa de estar selecionada. Faça backup dos saves; desative o KPF antes de começar uma missão nova. Beta inicial testada no Windows/Steam. Objetos de FMs personalizadas podem variar. Independente, sem DLL ou gerenciador obrigatório.
+
+AI disclosure: ChatGPT generated/refined the Squirrel code and assisted documentation and promotional art under Ric Viper's direction. Ric led design, decisions, gameplay tests and validation. No AI assets or voices are included in the game package.
